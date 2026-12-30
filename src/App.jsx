@@ -74,7 +74,7 @@ function App() {
         YouTube
       </a>
 
-      <a href="YOUR_TIKTOK_LINK" target="_https://www.youtube.com/@asuomafaith" rel="noreferrer">
+      <a href="YOUR_TIKTOK_LINK" target="_blank" rel="noreferrer">
         TikTok
       </a>
     </div>
@@ -887,7 +887,7 @@ function App() {
   </a>
   <p>© Asuoma Faith. All rights reserved.</p>
 
-  <div className="social-links">
+  <div className="footer-social-links">
     <a
   href="https://www.instagram.com/sterlingbella53/"
   target="_blank"

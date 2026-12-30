@@ -367,10 +367,9 @@ footer p {
   width: 18px;
   height: 18px;
 }
-
-@media (max-width: 900px) {
-  .nav-links {
-    gap: 16px;
+@media (max-width: 768px) {
+  .navbar .social-links {
+    display: none;
   }
 
   .hero {
@@ -381,18 +380,10 @@ footer p {
     font-size: 45px;
   }
 
-  .visual-frame {
+   .visual-frame {
     min-height: 400px;
   }
-}
 
-@media (max-width: 650px) {
-  .navbar {
-    min-height: 70px;
-    padding: 0 6%;
-  }
-
-  .nav-links,
   .nav-button {
     display: none;
   }
@@ -973,4 +964,21 @@ footer p {
   .mobile-social-links {
     display: flex;
   }
+}
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-social-links a {
+  color: #c9a45c;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-social-links a:hover {
+  color: #fff;
 }
